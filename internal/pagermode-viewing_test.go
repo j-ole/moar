@@ -4,9 +4,9 @@ import (
 	"os"
 	"testing"
 
+	"github.com/j-ole/twin"
 	"github.com/walles/moor/v2/internal/linemetadata"
 	"github.com/walles/moor/v2/internal/reader"
-	"github.com/j-ole/twin"
 	"gotest.tools/v3/assert"
 )
 
